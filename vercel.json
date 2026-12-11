@@ -14,7 +14,7 @@
     { "source": "/outcomes-disclaimer", "destination": "/legal#outcomes", "permanent": true },
     { "source": "/third-party-data-disclaimer", "destination": "/legal#third-party-data", "permanent": true },
     { "source": "/regulatory-disclaimer", "destination": "/legal#regulatory", "permanent": true },
-    { "source": "/privacy-policy", "destination": "/legal", "permanent": false },
+    { "source": "/privacy-policy", "destination": "/privacy", "permanent": true },
     { "source": "/disclaimers", "destination": "/legal", "permanent": true },
     { "source": "/founders", "destination": "/about", "permanent": true },
     { "source": "/teams", "destination": "/about", "permanent": true },

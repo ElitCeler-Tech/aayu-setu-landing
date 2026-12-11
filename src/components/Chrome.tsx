@@ -100,6 +100,7 @@ const footerCols = [
       ["About us", "/about"],
       ["Pricing", "/#pricing"],
       ["Privacy and security", "/security"],
+      ["Privacy policy", "/privacy"],
       ["Blog", "/blog"],
       ["Careers", "/careers"],
       ["FAQs", "/faq"],
