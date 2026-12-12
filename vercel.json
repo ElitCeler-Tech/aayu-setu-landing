@@ -1,4 +1,10 @@
 {
+  "headers": [
+    { "source": "/review/(.*)", "headers": [
+      { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive" },
+      { "key": "Referrer-Policy", "value": "no-referrer" }
+    ] }
+  ],
   "redirects": [
     { "source": "/medical-disclaimer", "destination": "/legal#medical", "permanent": true },
     { "source": "/ai-use-disclaimer", "destination": "/legal#ai-use", "permanent": true },
