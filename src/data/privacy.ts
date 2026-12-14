@@ -5,7 +5,7 @@
 
 export type PrivacySection = { slug: string; title: string; body: string[] };
 
-export const privacyUpdated = "11 December 2026";
+export const privacyUpdated = "15 December 2026";
 
 export const privacy: PrivacySection[] = [
   {
@@ -13,7 +13,20 @@ export const privacy: PrivacySection[] = [
     title: "Who we are",
     body: [
       "Ayussetu (\"we\", \"us\") runs the Ayussetu patient app, the Ayussetu Doctor app and www.ayussetu.com. This policy explains what personal data we collect, why, who we share it with, how long we keep it and the choices you have. It follows India's Digital Personal Data Protection Act, 2023.",
+      "It applies to the Ayussetu app for patients and families (app ID com.ayussetu.ayussetu) and the Ayussetu Doctor app for registered doctors (app ID com.ayussetu.doctor), both on Android and iOS, and to www.ayussetu.com.",
       "Questions or requests about your data: info@ayussetu.com.",
+    ],
+  },
+  {
+    slug: "our-promise",
+    title: "Our promise",
+    body: [
+      "Your health data belongs to you. In short:",
+      "We never sell, rent or trade your personal or health data.",
+      "We do not share your data with third parties for their own use, for advertising or for marketing.",
+      "There are no ads and no advertising or tracking tools in our apps or website.",
+      "A doctor or family group sees your records only after you consent, and you can take that consent back at any time.",
+      "You can delete your account and data whenever you want.",
     ],
   },
   {
